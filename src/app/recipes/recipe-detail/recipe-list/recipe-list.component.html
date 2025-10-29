@@ -1,0 +1,15 @@
+<div class="row mb-4">
+  <div class="col-xs-12">
+    <button class="btn" (click)="onCreateNewRecipe()">
+      <i class="bi bi-pencil me-2"></i>
+      New recipe
+    </button>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-12">
+    @for(item of recipes(); track item){
+    <app-recipe-item [recipe]="item" [index]="$index"> </app-recipe-item>}
+  </div>
+</div>

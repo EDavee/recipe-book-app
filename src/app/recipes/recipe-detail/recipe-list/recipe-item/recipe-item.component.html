@@ -1,0 +1,24 @@
+<div class="mb-3 card">
+  <a
+    class="d-flex justify-content-between align-items-center p-3 mb-2 shadow rounded-3"
+    style="cursor: pointer; text-decoration: none; color: inherit"
+    [routerLink]="[index()]"
+    routerLinkActive="active"
+  >
+    <div class="flex-grow-1 me-3">
+      <h4 class="mb-1 recipe-name">{{ recipe().name }}</h4>
+      <p class="mb-0 text-muted recipe-desc">
+        {{ recipe().description | wordLimit : 3 }}
+      </p>
+    </div>
+
+    <span>
+      <img
+        src="{{ recipe().imagePath }}"
+        alt="{{ recipe().name }}"
+        class="img-fluid rounded-circle"
+        style="max-height: 50px; min-width: 50px; object-fit: cover"
+      />
+    </span>
+  </a>
+</div>

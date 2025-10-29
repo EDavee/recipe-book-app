@@ -1,0 +1,54 @@
+input.ng-invalid.ng-touched,
+textarea.ng-invalid.ng-touched {
+  border: 1px solid red;
+}
+
+.action-btn {
+  background-color: #f59f00;
+  color: #ffff;
+  transition: background-color 0.3s ease-in-out;
+}
+.action-btn:hover {
+  background-color: #f08c00;
+}
+
+.switch-btn {
+  background-color: #dee2e6;
+  border: 1px solid #f59f00;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.switch-btn:hover {
+  background-color: #ced4da;
+}
+
+.container-for-form {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+form {
+  background-color: #ffff;
+}
+
+.form-control::placeholder {
+  color: #aaaaaa;
+  opacity: 1;
+}
+.form-control::-moz-placeholder {
+  color: #aaaaaa;
+  opacity: 1;
+}
+.form-control:-ms-input-placeholder {
+  color: #aaaaaa;
+}
+.form-control::-ms-input-placeholder {
+  color: #aaaaaa;
+}
+
+@media screen and (max-width: 344px) {
+  .switch-btn {
+    margin-top: 5px;
+  }
+}

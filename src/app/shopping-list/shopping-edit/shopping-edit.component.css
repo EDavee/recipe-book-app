@@ -1,0 +1,25 @@
+.btn-add-up {
+  background-color: #099268;
+  color: #ffff;
+}
+
+.btn-delete {
+  background-color: #f59f00;
+  color: #ffff;
+}
+
+.btn-clear {
+  background-color: #dee2e6;
+  border: 1px solid #f59f00;
+}
+
+@media screen and (max-width: 344px) {
+  .btn-clear {
+    margin-top: 5px;
+  }
+}
+
+div,
+input {
+  color: #495057;
+}

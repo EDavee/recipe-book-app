@@ -1,0 +1,16 @@
+.card {
+  border: none;
+  transition: transform 0.2s ease-in-out;
+}
+.card a {
+  background-color: #f1f3f5;
+}
+.card:hover {
+  transform: scale(1.03);
+}
+.recipe-name {
+  color: #f59f00;
+}
+.recipe-desc {
+  color: #495057;
+}

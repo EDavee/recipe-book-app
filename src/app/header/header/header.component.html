@@ -1,0 +1,98 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary mb-5">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="recipes"
+      ><i class="bi bi-fork-knife me-2"></i>Recipe book</a
+    >
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        @if(isAuthenticated){
+
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            aria-current="page"
+            routerLink="recipes"
+            routerLinkActive="active"
+            >Recipes</a
+          >
+        </li>
+        }
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            aria-current="page"
+            routerLink="shoppingList"
+            routerLinkActive="active"
+            >Shopping list</a
+          >
+        </li>
+        @if(!isAuthenticated){
+
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            aria-current="page"
+            routerLink="auth"
+            routerLinkActive="active"
+            >Authenticate</a
+          >
+        </li>
+        } @if(isAuthenticated){
+
+        <li class="nav-item">
+          <a
+            style="cursor: pointer"
+            class="nav-link active"
+            aria-current="page"
+            routerLinkActive="active"
+            (click)="onLogout()"
+            >Logout</a
+          >
+        </li>
+        } @if(isAuthenticated){
+
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Manage
+          </a>
+          <ul class="dropdown-menu">
+            <li>
+              <a
+                class="dropdown-item"
+                style="cursor: pointer"
+                (click)="onSaveData()"
+                >Save data</a
+              >
+            </li>
+            <li>
+              <a
+                class="dropdown-item"
+                style="cursor: pointer"
+                (click)="onFetchData()"
+                >Fetch data</a
+              >
+            </li>
+          </ul>
+        </li>
+        }
+      </ul>
+    </div>
+  </div>
+</nav>

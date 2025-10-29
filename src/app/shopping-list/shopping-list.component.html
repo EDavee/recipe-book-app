@@ -1,0 +1,21 @@
+<div class="row justify-content-center mt-5">
+  <div class="col-12 col-sm-10 col-md-8 col-lg-6">
+    <div class="shopping-card-container shadow rounded-3 p-5 bg-white">
+      <app-shopping-edit></app-shopping-edit>
+
+      <hr class="mt-4 mb-4" />
+      <div class="list-container">
+        <div class="list-group list">
+          @for(ingredient of ingredients; track ingredient){
+          <a
+            (click)="onEditItem($index)"
+            class="list-group-item mt-2 mb-2 list-item-style"
+            style="cursor: pointer"
+            >{{ ingredient.name }} ({{ ingredient.amount }})</a
+          >
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

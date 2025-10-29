@@ -1,0 +1,38 @@
+.navbar-nav .nav-link {
+  transition: background-color 0.3s ease-in-out;
+
+  color: var(--bs-navbar-color);
+
+  border-radius: 0.375rem;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: #099268;
+
+  color: #ffff !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: #099268 !important;
+}
+
+.navbar-nav .nav-link.active:hover {
+  background-color: #099268;
+  color: #ffff !important;
+}
+
+.navbar {
+  background-color: #dee2e6 !important ;
+}
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #099268;
+  color: #ffff !important;
+}
+.dropdown-item.active {
+  background-color: #099268 !important;
+  color: #ffff !important;
+}
+.dropdown-item {
+  transition: background-color 0.3s ease-in-out;
+}

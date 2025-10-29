@@ -1,0 +1,10 @@
+.list a {
+  background-color: #099268;
+  border-radius: 10px;
+  color: #ffff;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.list a:hover {
+  background-color: #12b886;
+}

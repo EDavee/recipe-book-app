@@ -1,0 +1,18 @@
+input.ng-invalid.ng-touched,
+textarea.ng-invalid.ng-touched {
+  border: 1px solid red;
+}
+.btn-save,
+.btn-addIng {
+  background-color: #099268;
+  color: #ffff;
+}
+.btn-cancel,
+.btn-x {
+  background-color: #f59f00;
+  color: #ffff;
+}
+label,
+input {
+  color: #495057;
+}
